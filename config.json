@@ -1,0 +1,47 @@
+{
+  "Cisco-IOS-XE-native:native": {
+    "hostname": "CSR1kv",
+    "interface": {
+      "Loopback": [
+        {
+          "name": "70",
+          "description": "Task39-Interface1",
+          "ip": {
+            "address": {
+              "primary": {
+                "address": "10.39.1.1",
+                "mask": "255.255.255.0"
+              }
+            }
+          }
+        },
+        {
+          "name": "80",
+          "description": "Task39-Interface2",
+          "ip": {
+            "address": {
+              "primary": {
+                "address": "10.39.2.1",
+                "mask": "255.255.255.0"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "router": {
+      "Cisco-IOS-XE-ospf:ospf": [
+        {
+          "id": 1,
+          "network": [
+            {
+              "ip": "10.39.0.0",
+              "mask": "0.0.255.255",
+              "area": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
